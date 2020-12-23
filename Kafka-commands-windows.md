@@ -16,3 +16,7 @@ kafka-console-producer.bat --bootstrap-server localhost:9092 --topic streams-pla
 
 _**Console consumer**_
 kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic streams-plaintext-output --from-beginning
+
+**Describe topic**
+
+D:\Kafka\kafka_2.13-2.6.0\bin\windows>kafka-topics.bat --bootstrap-server localhost:9092 --topic first_topic --describe
